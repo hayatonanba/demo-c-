@@ -1,0 +1,31 @@
+# Node (frontend 共通)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Vite / React build
+dist/
+*.local
+
+# .NET (backend)
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.cache
+*.log
+
+# Visual Studio / Rider 等 IDE
+.vscode/
+.idea/
+*.sln.iml
+
+# OS ごとの不要ファイル
+.DS_Store
+Thumbs.db
